@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "skills": {
+    "backend-dev-guidelines": {
+      "type": "domain",
+      "enforcement": "suggest",
+      "priority": "high",
+      "promptTriggers": {
+        "keywords": ["api", "backend", "controller", "service", "entity", "repository"]
+      }
+    },
+    "frontend-dev-guidelines": {
+      "type": "domain",
+      "enforcement": "suggest",
+      "priority": "high",
+      "promptTriggers": {
+        "keywords": ["react", "component", "frontend", "ui", "tsx", "page"]
+      }
+    }
+  }
+}
